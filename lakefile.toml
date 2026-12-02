@@ -1,6 +1,6 @@
 name = "some_lean_problems"
 keywords = ["math"]
-defaultTargets = ["SomeLeanProblems"]
+defaultTargets = ["SomeLeanProblems", "Solutions"]
 
 [[require]]
 name = "mathlib"
@@ -14,5 +14,11 @@ relaxedAutoImplicit = false
 [[lean_lib]]
 name = "SomeLeanProblems"
 globs = ["SomeLeanProblems.+"]
+[lean_lib.leanOptions]
+warn.sorry = false
+
+[[lean_lib]]
+name = "Solutions"
+globs = ["Solutions.+"]
 [lean_lib.leanOptions]
 warn.sorry = false
